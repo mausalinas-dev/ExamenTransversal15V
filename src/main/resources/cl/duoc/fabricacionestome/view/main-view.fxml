@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.VBox?>
+
+<VBox prefWidth="320" spacing="12" style="-fx-font-size: 13px" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="cl.duoc.fabricacionestome.controller.MainController">
+    <padding>
+        <Insets bottom="16" left="16" right="16" top="16" />
+    </padding>
+   <children>
+      <Label fx:id="lblTituloMenu" maxWidth="Infinity" alignment="CENTER" style="-fx-font-size: 18px; -fx-font-weight: bold;" text="Fabricaciones Tomé" />
+      <Label maxWidth="Infinity" alignment="CENTER" text="Menú principal" />
+      <Button fx:id="btnProduccion" maxWidth="Infinity" mnemonicParsing="false" onAction="#abrirProduccion" text="Producción" />
+      <Button fx:id="btnVenta" maxWidth="Infinity" mnemonicParsing="false" onAction="#abrirVenta" text="Venta" />
+      <Button fx:id="btnInsumos" maxWidth="Infinity" mnemonicParsing="false" onAction="#abrirInsumos" text="Materia Prima e Insumos" />
+      <Button fx:id="btnStock" maxWidth="Infinity" mnemonicParsing="false" onAction="#abrirStock" text="Stock" />
+   </children>
+</VBox>
