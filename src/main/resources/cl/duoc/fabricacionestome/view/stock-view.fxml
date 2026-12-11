@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+
+<VBox prefHeight="532" prefWidth="1003" spacing="12" style="-fx-font-size: 13px;" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="cl.duoc.fabricacionestome.controller.StockController">
+    <padding>
+        <Insets bottom="16" left="16" right="16" top="16" />
+    </padding>
+   <children>
+      <Label fx:id="lblStock" style="-fx-font-size: 18px; -fx-font-weight: bold;" text="Stock de productos terminados" />
+      <Label text="Disponible = unidades producidas - unidades vendidas" />
+      <TableView fx:id="tblStock" prefHeight="393.0" prefWidth="971.0" VBox.vgrow="ALWAYS">
+        <columns>
+          <TableColumn fx:id="colProducto" prefWidth="260.0" text="Producto" />
+          <TableColumn fx:id="colProducido" prefWidth="140.0" text="Producido" />
+          <TableColumn fx:id="colVendido" prefWidth="140.0" text="Vendido" />
+          <TableColumn fx:id="colDisponible" prefWidth="140.0" text="Disponible" />
+          <TableColumn fx:id="colKilos" prefWidth="160.0" text="Kg en bodega" />
+        </columns>
+      </TableView>
+      <HBox spacing="8">
+         <children>
+            <Button fx:id="btnActualizar" mnemonicParsing="false" onAction="#actualizarStock" text="Actualizar" />
+            <Button fx:id="btnVolverMenu" mnemonicParsing="false" onAction="#volverMenu" text="Volver Al Menú Principal" />
+         </children>
+      </HBox>
+      <Label fx:id="lblMensaje" maxWidth="Infinity" minHeight="34" wrapText="true" />
+   </children>
+</VBox>
